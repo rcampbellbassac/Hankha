@@ -1,6 +1,6 @@
 # Hankha ຮ້ານຄ້າ
 
-**A free sign-painting display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.100).**
+**A free sign-painting display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.110).**
 
 [Try it online](https://rcampbellbassac.github.io/Hankha/) · [Download](https://github.com/rcampbellbassac/Hankha/releases/latest/download/Hankha.zip) · [ລາວ](#ລາວ) · [ไทย](#ไทย) · [ខ្មែរ](#ខ្មែរ)
 
@@ -34,9 +34,9 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 **ຟອນພາດຫົວແບບປ້າຍຮ້ານຄ້າຟຣີ ສຳລັບພາສາລາວ, ໄທ, ຂະເໝນ ແລະ ອັງກິດ.**
 
-ຊື່ Hankha (ຮ້ານຄ້າ) ໝາຍເຖິງຮ້ານຄ້າ ຄືກັບປ້າຍໜ້າຮ້ານແຕ້ມມືທີ່ມີເງົາຕົກກະທົບ. ຕົວອັກສອນຖືກວາດດ້ວຍການຈຳລອງອັກສອນປ້າຍຮ້ານແບບມີເງົາບົນໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Rye, Sancreek ແລະ ປ້າຍໜ້າຮ້ານສະໄໝກ່ອນ.
+ຊື່ Hankha (ຮ້ານຄ້າ) ໝາຍເຖິງຮ້ານຄ້າ ຄືກັບປ້າຍໜ້າຮ້ານແຕ້ມມືທີ່ມີເງົາຕົກກະທົບ. ຕົວອັກສອນຖືກແຕ້ມດ້ວຍການຈຳລອງອັກສອນປ້າຍຮ້ານແບບມີເງົາເທິງໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Rye, Sancreek ແລະ ປ້າຍໜ້າຮ້ານສະໄໝກ່ອນ.
 
-> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ຟອຍທາສີ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
+> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ພູ່ກັນ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
 
 1. ດາວໂຫຼດໄຟລ໌ zip ຈາກລຸ້ນຫຼ້າສຸດ.
 2. ແຕກໄຟລ໌ zip ແລ້ວເປີດໄຟລ໌ TTF.
